@@ -1,0 +1,7 @@
+torch>=2.1.0
+transformers>=4.51.0
+decord>=0.6.0
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
